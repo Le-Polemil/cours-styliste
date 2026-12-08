@@ -5,6 +5,7 @@ window.COURSE = {
   "iconSet": "tabler@3.55.0",
   "baseLine": "Ce qu'il faut savoir faire pour bien t'habiller, puis conseiller un proche.",
   "furtherLine": "Une fois le socle acquis : transformer le conseil en activité.",
+  "current": "1.1.2",
   "tests": [
     {
       "id": "2-placement-20261201",
@@ -61,7 +62,7 @@ window.COURSE = {
             {
               "id": "1.1.2",
               "title": "T-shirts et pulls : la maille",
-              "status": "todo",
+              "status": "covered",
               "requires": [
                 "1.1.1"
               ]

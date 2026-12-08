@@ -9,6 +9,10 @@ Vérifiées en novembre 2026. ⚠︎ = accès non vérifié directement (Reddit 
   Points de contrôle concrets veste, chemise, pantalon (épaules, col, manches, cassure). À utiliser pour : leçons fit.
 - [Article : « Suit Alterations: What a Tailor Can (& Can't) Do », Sven Raphael Schneider, Gentleman's Gazette (2024)](https://www.gentlemansgazette.com/suit-alterations-what-a-tailor-can-do/)
   Ce qui est facile / difficile / impossible à retoucher sur veste et pantalon. À utiliser pour : décider « retouche ou pas ».
+- [Article : « The Best Damn Guide to Men's T-Shirts on the Internet », Brett & Kate McKay, Art of Manliness (2015, mis à jour 2026)](https://www.artofmanliness.com/style/the-best-damn-guide-to-mens-t-shirts-on-the-internet/)
+  Coupe du T-shirt (épaules, manche à mi-bras, longueur couvrant la ceinture, col en V ≤ 3 pouces), matières. À utiliser pour : leçon 1.1.2, maille.
+- [Article : « The Perfect Fit: Sweaters », Beau Hayhoe, Effortless Gent (2017, mis à jour 2023)](https://effortlessgent.com/the-perfect-fit-sweaters/)
+  Coupe du pull (épaules, côtés, test de la chemise Oxford, longueur mi-ceinture), matières qui tiennent. À utiliser pour : leçon 1.1.2, maille.
 - [Fil : Derek Guy (@dieworkwear) sur l'achat de vêtements avec des mesures (fév. 2024)](https://threadreaderapp.com/thread/1759733578894807463)
   Mesurer à plat un vêtement étalon et comparer aux mesures du vendeur ; hauts et pantalons ; déconseille costumes/vestes d'occasion non essayés. Ne chiffre aucune tolérance. À utiliser pour : tout achat en ligne / Vinted.
 - [Standard & Strange : « How we measure »](https://standardandstrange.com/pages/how-we-measure)
@@ -65,5 +69,5 @@ Vérifiées en novembre 2026. ⚠︎ = accès non vérifié directement (Reddit 
 - Pas de source francophone indépendante sur le vestiaire homme ; [BonneGueule](https://bonnegueule.fr/blogs/medias) a de vrais guides dans ses archives mais c'est du contenu de marque.
 - Aucune validation scientifique de la colorimétrie saisonnière ni des typologies morphologiques.
 - Pas de syndicat professionnel français joignable (SNCICPI : domaine hors ligne).
-- Fit des T-shirts et chemises portées dehors : pas de source solide trouvée pour l'instant.
+- Fit des chemises portées dehors (longueur) : pas de source solide. Manches de pull : pas de repère vérifié (A Hume, lu partiellement, à revérifier).
 - Tolérances chiffrées entre mesures d'étalon et d'annonce : aucune source fiable ; seuils actuels = hypothèse à calibrer avec l'expérience.
