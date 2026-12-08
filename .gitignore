@@ -1,0 +1,5 @@
+# >>> learn:publish
+# Written by /learn:publish; edit outside these markers.
+.course-data.before.js
+.DS_Store
+# <<< learn:publish

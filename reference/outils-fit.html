@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils de coupe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/reference.css">
+</head>
+<body class="ref">
+<main class="wrap narrow">
+
+<header>
+  <p class="eyebrow"><a href="../course.html">Devenir styliste</a> · Outils</p>
+  <h1>Outils de coupe</h1>
+  <p class="lead">L'audit de tes hauts et le comparateur de mesures Vinted. Tes saisies restent dans ce navigateur.</p>
+</header>
+
+<section id="audit">
+  <h2>Audit des hauts</h2>
+  <small>Leçon : <a href="../lesson.html#1.1.1">1.1.1 · Le fit des hauts</a></small>
+  <p>Enfile chaque haut devant un miroir, de face, bras le long du corps, puis coche les quatre points. Le verdict se calcule à partir de ce qui est retouchable ou non.</p>
+  <div class="audit">
+  <script type="application/json">
+  {
+    "storageKey": "audit-hauts-v1",
+    "garments": 3,
+    "placeholder": "Ex. chemise Oxford bleue",
+    "checkpoints": [
+      { "id": "epaules", "label": "Épaules", "help": "La couture tombe-t-elle au bord de l'os de l'épaule ?",
+        "big": "Trop larges", "small": "Trop étroites", "fixBig": false, "fixSmall": false },
+      { "id": "torse", "label": "Torse", "help": "Ni plis en X aux boutons, ni tissu qui bouffe sur les côtés ?",
+        "big": "Trop ample", "small": "Trop serré", "fixBig": true, "fixSmall": false },
+      { "id": "manches", "label": "Manches", "help": "Chemise : base du pouce. Veste : on voit 1-2 cm de manchette.",
+        "big": "Trop longues", "small": "Trop courtes", "fixBig": true, "fixSmall": false },
+      { "id": "longueur", "label": "Longueur (veste)", "help": "Couvre les fesses, arrive vers la jointure du pouce. Pour une chemise : Sans objet.",
+        "big": "Trop longue", "small": "Trop courte", "fixBig": true, "fixSmall": false, "na": true }
+    ]
+  }
+  </script>
+  </div>
+</section>
+
+<section id="comparateur">
+  <h2>Comparateur étalon / annonce</h2>
+  <small>Leçon : <a href="../lesson.html#1.3.1">1.3.1 · Les mesures à plat des hauts</a></small>
+  <p>Saisis une fois les mesures de ta chemise étalon, puis celles de chaque annonce. ★ = mesure bloquante (épaules, ±1 cm) ; les autres tolèrent ±2 cm, seuils de départ à recalibrer avec tes achats.</p>
+  <div class="measure-compare">
+  <script type="application/json">
+  {
+    "storageKey": "etalon-haut-v1",
+    "measures": [
+      { "id": "epaules", "label": "Épaules", "tol": 1, "critical": true, "help": "Couture à couture, côté dos" },
+      { "id": "poitrine", "label": "Poitrine", "tol": 2, "critical": false, "help": "Aisselle à aisselle, à plat" },
+      { "id": "longueur", "label": "Longueur", "tol": 2, "critical": false, "help": "Milieu du col dos → bas" },
+      { "id": "manche", "label": "Manche", "tol": 2, "critical": false, "help": "Couture d'épaule → poignet" }
+    ]
+  }
+  </script>
+  </div>
+
+  <h3>Message type au vendeur</h3>
+  <p class="msg" id="msg-vendeur">Bonjour ! La chemise m'intéresse. Pourriez-vous me donner ses mesures à plat, s'il vous plaît ?
+– épaules : d'une couture d'épaule à l'autre, côté dos
+– poitrine : d'une aisselle à l'autre
+– longueur : du milieu du col, côté dos, jusqu'en bas
+– manche : de la couture d'épaule au poignet
+Merci beaucoup !</p>
+  <div><button type="button" data-copy="msg-vendeur" class="no-print">Copier le message</button></div>
+</section>
+
+</main>
+<script src="../assets/audit.js"></script>
+<script src="../assets/measure-compare.js"></script>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

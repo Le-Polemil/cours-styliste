@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<!-- Cercle chromatique RYB à 12 couleurs (primaires rouge, jaune, bleu), comme dans Gentleman's Gazette, « How to Use the Color Wheel » (2019). Dessiné pour le cours. -->
+<path d="M153.4,26.1 A180,180 0 0 1 246.6,26.1 L218.1,132.4 A70,70 0 0 0 181.9,132.4 Z" fill="#F4D300" stroke="#ffffff" stroke-width="3"/>
+<path d="M246.6,26.1 A180,180 0 0 1 327.3,72.7 L249.5,150.5 A70,70 0 0 0 218.1,132.4 Z" fill="#F7A600" stroke="#ffffff" stroke-width="3"/>
+<path d="M327.3,72.7 A180,180 0 0 1 373.9,153.4 L267.6,181.9 A70,70 0 0 0 249.5,150.5 Z" fill="#EE7D00" stroke="#ffffff" stroke-width="3"/>
+<path d="M373.9,153.4 A180,180 0 0 1 373.9,246.6 L267.6,218.1 A70,70 0 0 0 267.6,181.9 Z" fill="#E5501E" stroke="#ffffff" stroke-width="3"/>
+<path d="M373.9,246.6 A180,180 0 0 1 327.3,327.3 L249.5,249.5 A70,70 0 0 0 267.6,218.1 Z" fill="#D7261E" stroke="#ffffff" stroke-width="3"/>
+<path d="M327.3,327.3 A180,180 0 0 1 246.6,373.9 L218.1,267.6 A70,70 0 0 0 249.5,249.5 Z" fill="#B0215F" stroke="#ffffff" stroke-width="3"/>
+<path d="M246.6,373.9 A180,180 0 0 1 153.4,373.9 L181.9,267.6 A70,70 0 0 0 218.1,267.6 Z" fill="#6B2C83" stroke="#ffffff" stroke-width="3"/>
+<path d="M153.4,373.9 A180,180 0 0 1 72.7,327.3 L150.5,249.5 A70,70 0 0 0 181.9,267.6 Z" fill="#3E3F94" stroke="#ffffff" stroke-width="3"/>
+<path d="M72.7,327.3 A180,180 0 0 1 26.1,246.6 L132.4,218.1 A70,70 0 0 0 150.5,249.5 Z" fill="#1B5FAA" stroke="#ffffff" stroke-width="3"/>
+<path d="M26.1,246.6 A180,180 0 0 1 26.1,153.4 L132.4,181.9 A70,70 0 0 0 132.4,218.1 Z" fill="#0F8A8A" stroke="#ffffff" stroke-width="3"/>
+<path d="M26.1,153.4 A180,180 0 0 1 72.7,72.7 L150.5,150.5 A70,70 0 0 0 132.4,181.9 Z" fill="#3B9B3A" stroke="#ffffff" stroke-width="3"/>
+<path d="M72.7,72.7 A180,180 0 0 1 153.4,26.1 L181.9,132.4 A70,70 0 0 0 150.5,150.5 Z" fill="#9CC23A" stroke="#ffffff" stroke-width="3"/>
+</svg>
